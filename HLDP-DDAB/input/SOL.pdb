@@ -1,0 +1,11 @@
+TITLE     SOL
+REMARK   4      COMPLIES WITH FORMAT V. 3.0, 1-DEC-2006
+REMARK 888
+REMARK 888 WRITTEN BY MAESTRO (A PRODUCT OF SCHRODINGER, LLC)
+HETATM    1  OW  SOL C   1      -0.091   0.787   2.999  1.00  0.00           O  
+HETATM    2  HW1 SOL C   1       0.806   1.415   2.895  1.00  0.00           H  
+HETATM    3  HW2 SOL C   1      -0.439   0.813   4.042  1.00  0.00           H  
+CONECT    1    2    3
+CONECT    2    1
+CONECT    3    1
+END   

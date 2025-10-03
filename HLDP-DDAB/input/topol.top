@@ -1,0 +1,50 @@
+;
+;	File 'topol.top' was generated
+;	By user: xieqin (1001)
+;	On host: imddlab
+;	At date: Thu Aug  7 14:17:25 2025
+;
+;	This is a standalone topology file
+;
+;	Created by:
+;	              :-) GROMACS - gmx pdb2gmx, 2022.1-conda_forge (-:
+;	
+;	Executable:   /home/xieqin/miniconda3/envs/gmxMMPBSA/bin.AVX2_256/gmx
+;	Data prefix:  /home/xieqin/miniconda3/envs/gmxMMPBSA
+;	Working dir:  /data/xieqin/softwars/aitools/proteinpredict/boltz2/boltz-main/cry1-fbxl3-m47/boltz_results_affinity-cry1-fbxl3-m47/predictions/affinity-cry1-fbxl3-m47
+;	Command line:
+;	  gmx pdb2gmx -f OVALBUMIN-1OVA.pdb -o protein.pdb -ff amber99sb-ildn -water tip3p
+;	Force field was read from the standard GROMACS share directory.
+;
+
+; Include forcefield parameters
+#include "amber99sb-ildn.ff/forcefield.itp"
+
+#include "HLDP.prm"
+#include "DDA.prm"
+
+#include "HLDP.itp"
+#include "DDA.itp"
+
+; Include water topology
+#include "amber99sb-ildn.ff/tip3p.itp"
+
+#ifdef POSRES_WATER
+; Position restraint for each water oxygen
+[ position_restraints ]
+;  i funct       fcx        fcy        fcz
+   1    1       1000       1000       1000
+#endif
+
+; Include topology for ions
+#include "amber99sb-ildn.ff/ions.itp"
+
+[ system ]
+; Name
+2 RESOLUTION
+
+[ molecules ]
+; Compound        #mols
+HLD  20
+GA3  10
+SOL  10000

@@ -1,0 +1,21 @@
+tolerance 2.0
+add_box_sides 1.2
+
+structure HLDP.pdb
+  number 20
+  inside  box 0. 0. 0. 100. 100. 100.
+end structure
+
+structure DDAB.pdb
+  number 10
+  inside  box 0. 0. 0. 100. 100. 100.
+end structure
+output mix.pdb
+
+structure SOL.pdb
+  number 10000
+  inside  box 0. 0. 0. 100. 100. 100.
+end structure
+output mix.pdb
+
+
